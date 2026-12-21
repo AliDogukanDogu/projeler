@@ -1,6 +1,14 @@
-# Projelerim – Ali Doğukan Doğu
+# Ali Doğukan Doğu – Profil ve Projeler
 
 Yozgat Bozok Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Aksaray Üniversitesi Bilgisayar Programcılığı ön lisans mezunuyum ve 3 yıl bilgisayar sektöründe çalıştım. Bu sayfada üzerinde çalıştığım projelerin kısa özetleri var.
+
+## Eğitim
+- **Yozgat Bozok Üniversitesi, Bilgisayar Mühendisliği:** 3. sınıf, devam ediyor
+- **Şırnak Üniversitesi, Bilgisayar Mühendisliği:** 1. sınıf (yatay geçişle Yozgat'a geçtim)
+- **ODTÜ Kuzey Kıbrıs Kampüsü, Bilgisayar Mühendisliği:** DGS ile giriş, İngilizce hazırlık yılı
+- **Düzce Üniversitesi:** iki aylık yaz okulu
+- **Aksaray Üniversitesi, Bilgisayar Programcılığı:** ön lisans, mezun
+- **Lise:** bir yıl Güzel Sanatlar Lisesi'nin resim bölümünde okudum; liseyi zamanında bitirdim
 
 ## Projeler
 
@@ -63,6 +71,9 @@ theHunter: Call of the Wild için açık kaynak (MIT) bir harita aracının fork
 - Figma ve React ile web arayüzü tasarımı.
 - Ses işleme ve makine öğrenmesi: FFT, MFCC, ses sınıflandırma.
 - Android'de gerçek zamanlı insan sesini öne çıkaran uygulama fikri.
+
+## İlgi alanları
+- **Sanat:** lisede bir yıl Güzel Sanatlar Lisesi'nin resim bölümünde okudum, sanata ilgim sürüyor.
 
 ## İletişim
 - Web: alidogukandogu.com
