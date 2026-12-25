@@ -14,9 +14,9 @@ Yozgat Bozok Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. 
 
 ### MESA – Borsa İstanbul için Al/Sat/Bekle karar destek sistemi
 Yazılım Analizi ve Tasarımı dersi için 4 kişilik ekiple geliştirdiğimiz projenin fikir sahibi ve ekip lideriyim.
-- 26 aday değişkenin her biri sinyale girmeden önce 7 istatistiksel testten geçer (bilgi katsayısı, FDR düzeltmeli permütasyon, istikrar, rejim, walk-forward katkı vb.). Kanıt yoksa sistem sinyal vermez.
+- 55 aday değişkeni 7 istatistiksel testten geçirdik (bilgi katsayısı, FDR düzeltmeli permütasyon, istikrar, rejim, walk-forward katkı vb.); hiçbiri hepsini geçemeyince canlı modeli sabit ağırlıklı momentum ve değer sıralamasına çevirdik.
 - 20 BIST hissesi ve 8 piyasa serisi, 2014–2026 günlük veri; ayrı tutulan bir yıllık test dönemi.
-- Python, SQLite, Typer komut satırı, Streamlit arayüzü, 81 otomatik test, ruff ve iki GitHub Actions iş akışı (her push'ta test, her iş günü veri ve sinyal hattı).
+- Python, SQLite, Typer komut satırı, Streamlit arayüzü, 160'tan fazla otomatik test, ruff ve iki GitHub Actions iş akışı (her push'ta test, her iş günü veri ve sinyal hattı).
 - Benim payım: sistem mimarisi, karar ve sinyal motoru, yayın hattı, ekip pull request'lerinin entegrasyonu.
 - MESA yatırım tavsiyesi vermez; eğitim amaçlı bir araçtır.
 
@@ -47,7 +47,6 @@ ChatGPT, Claude, Gemini ve DeepSeek sohbetlerini tek bir yerel arayüzde birleş
 ### Full-stack saat uygulaması (Web Programlama dersi)
 Kullanıcıya özel saat, kronometre ve zamanlayıcı.
 - Frontend Netlify'da; Node.js ve Express ile REST API Render'da; PostgreSQL (Supabase) veritabanı.
-- Depo: [web-programlama-projem](https://github.com/AliDogukanDogu/web-programlama-projem)
 
 ### Ders çalışma planlayıcı
 Ders ekleyip haftalık tekrar, konu çalışması ve soru çözümü görevleri üreten küçük bir Node.js/Express uygulaması.
